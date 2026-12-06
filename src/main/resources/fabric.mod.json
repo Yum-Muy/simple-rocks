@@ -2,14 +2,14 @@
 	"schemaVersion": 1,
 	"id": "simple_rocks",
 	"version": "${version}",
-	"name": "simple_rocks",
-	"description": "A mod to add simple rocks to the overworld.",
+	"name": "Simple Rocks",
+	"description": "A mod that adds simple rocks to the (over)world.",
 	"authors": [
-		"Yummuy"
+		"yummuy"
 	],
 	"contact": {
 		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+		"sources": "https://github.com/Yum-Muy/simple-rocks"
 	},
 	"license": "CC0-1.0",
 	"icon": "assets/simple_rocks/icon.png",
