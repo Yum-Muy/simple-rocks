@@ -1,0 +1,5 @@
+// 26.2	-999999999-01-01T00:00:00	simple_rocks/World Generation
+20dca0596e829998a75d526ca878d8bd237c1b00 data/simple_rocks/worldgen/configured_feature/patch_rock.json
+67bb4908bd1d74a6c099fe9da50e57cbe0874bd2 data/simple_rocks/worldgen/configured_feature/patch_rock_water.json
+56a25fbeeaa98441e96e3d2c49a28ae2cd71dde3 data/simple_rocks/worldgen/placed_feature/patch_rock_placed.json
+6a07cff7104777c2bb9d56ba8ff7ecfc5f1812a1 data/simple_rocks/worldgen/placed_feature/patch_rock_water_placed.json

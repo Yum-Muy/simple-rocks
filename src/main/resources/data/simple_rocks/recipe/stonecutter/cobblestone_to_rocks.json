@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": [
+    "minecraft:cobblestone"
+  ],
+  "result": {
+    "id": "simple_rocks:rock",
+    "count": 8
+  }
+}
